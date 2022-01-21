@@ -1,5 +1,5 @@
-`Member(name, email*, password, galleons)` <br>
-`Tutoring(id*, email, classCode, className, price, rating, availablilty)` <br>
+`Member(name, email*, phone, password, galleons)` <br>
+`Tutoring(id*, email, classCode, className, price, rating, availability)` <br>
 `Class(code*, name*)` <br>
 
 
