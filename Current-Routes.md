@@ -76,8 +76,12 @@
     `}`
 
 * /users/:username
-    * Returns the user's username, given a username
+    * Returns the user's profile info, given a username
     * Schema
     `user: User {`
     `username: String`
+    `firstname: String`
+    `lastname: String`
+    `email: String`
+    `phone: String`
     `}`
