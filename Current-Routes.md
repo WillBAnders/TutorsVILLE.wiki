@@ -85,3 +85,8 @@
     `email: String`
     `phone: String`
     `}`
+
+* /tutors/class/:code
+    * <ADD Desc> (new route)
+    * Schema
+    * <ADD Schema>
